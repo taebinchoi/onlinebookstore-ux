@@ -2,6 +2,8 @@
 
 교보문고의 쿠폰 표시 방식을 중심으로 한 장바구니 화면 개선안 설계 및 A/B 테스트 계획
 
+**[보고서 전문(PDF, 30쪽)](report/bookstore-cart-ux-report.pdf)**
+
 ## 주요 결과
 
 - **이탈 지점**: 장바구니 이용자 12,545명 중 결제 시작 45%, 전체 단계 중 이탈 최다
@@ -20,6 +22,7 @@
 
 | 파일 | 내용 |
 |---|---|
+| `report/bookstore-cart-ux-report.pdf` | 최종 보고서 |
 | `sql/01_event_counts_one_day.sql` | 하루 동안의 행동 횟수 |
 | `sql/02_user_counts_one_day.sql` | 하루 동안의 이용자 수 |
 | `sql/03_funnel.sql` | 구매 단계별 이용자 수 |
@@ -48,5 +51,5 @@ python simulation/cart_mockup_simulation.py
 
 - 교보문고가 아닌 Google 굿즈 쇼핑몰의 로그, 일부 값은 비식별 처리로 변형
 - 퍼널은 행동 여부만 집계, 행동 순서는 미반영
-- 결제 시작 비율의 상승 폭, 쿠폰 사용 비율, 책 추가 비율은 가정값
+- 결제 시작 비율의 변화, 쿠폰 사용 비율, 책 추가 비율은 선행 연구를 참고한 가정값(근거는 보고서 표 13)
 - 실제 효과는 A/B 테스트로 검증 필요
